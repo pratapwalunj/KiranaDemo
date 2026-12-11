@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kirana Shop App Demo</title>
+<meta name="claude:search" content="Clickable static demo of a kirana shop ordering app: customer, owner and delivery screens with Marathi labels">
+<meta name="theme-color" content="#0d5a38">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kirana">
+<link href="vendor/fonts.css" rel="stylesheet">
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-md demo-bar">
+  <div class="container-xl">
+    <span class="navbar-brand">🏪 Kirana <span class="d-none d-sm-inline">app · demo</span></span>
+    <div class="btn-group seg" role="group" aria-label="Who is using the app">
+      <button data-role="customer">🛒<span class="d-none d-sm-inline"> Customer</span></button>
+      <button data-role="owner">🏪<span class="d-none d-sm-inline"> Owner</span></button>
+      <button data-role="delivery">🛵<span class="d-none d-sm-inline"> Delivery</span></button>
+    </div>
+    <button class="tiny ms-2" id="installBtn" hidden style="background:var(--ac);color:var(--acI);border-color:var(--ac)" aria-label="Install app">⬇<span class="d-none d-sm-inline"> Install app</span></button>
+    <button class="navbar-toggler tiny ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#demoMenu" aria-controls="demoMenu" aria-expanded="false" aria-label="Menu">☰</button>
+    <div class="collapse navbar-collapse justify-content-end gap-2 mt-2 mt-md-0" id="demoMenu">
+      <button class="tiny" id="lang" data-a="lang">मराठी</button>
+      <button class="tiny" data-a="reset">↺ Reset demo</button>
+    </div>
+  </div>
+</nav>
+<main id="app"></main>
+<div class="k-toast" id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="core.js"></script>
+<script src="customer.js"></script>
+<script src="owner.js"></script>
+<script src="delivery.js"></script>
+<script>render(true);</script>
+<script src="pwa.js"></script>
+</body>
+</html>
